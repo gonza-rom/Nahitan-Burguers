@@ -30,7 +30,7 @@ export const MENU = [
     nombre: 'Burger Cheese Onion',
     ingredientes: ['Doble cheddar Milkau', 'Medallón 120gr', 'Panceta ahumada', '3 aros de cebolla rebozados', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/sin-imagen.png',
+    imagen: '/cheese-onion/cheese-onion.jpeg',
     precios: { Simple: 13150, Doble: 15150, Triple: 17150 },
   },
   {
@@ -39,7 +39,7 @@ export const MENU = [
     nombre: 'Burger Especial',
     ingredientes: ['Triple queso Dambo La Paulina', 'Medallón 120gr', 'Jamón cocido Lario', 'Lechuga fresca', 'Tomate', 'Huevo', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/sin-imagen.png',
+    imagen: '/especial/especial.jpeg',
     precios: { Simple: 13000, Doble: 15000, Triple: 17000 },
   },
   {
@@ -57,7 +57,7 @@ export const MENU = [
     nombre: 'Burger Oklahoma',
     ingredientes: ['Triple cheddar Milkau', 'Medallón smasheado con cebolla', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/sin-imagen.png',
+    imagen: '/oklahoma/oklahoma.jpeg',
     precios: { Simple: 12000, Doble: 14000, Triple: 16000 },
   },
   {
