@@ -2,7 +2,6 @@
 export const CATEGORIAS = [
   { id: 'burgers', nombre: "Burger's" },
   { id: 'zapping', nombre: 'Zapping' },
-  { id: 'combos', nombre: 'Combos' },
   { id: 'bebidas', nombre: 'Bebidas' },
 ];
 
@@ -13,7 +12,7 @@ export const MENU = [
     nombre: 'Burger Nahitan',
     ingredientes: ['Triple cheddar Milkau', 'Medallón 120gr', 'Panceta ahumada', 'Cebolla caramelizada', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/nahitan/nahitan.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 12000, Doble: 14000, Triple: 16000 },
   },
   {
@@ -22,7 +21,7 @@ export const MENU = [
     nombre: 'Burger Cheese',
     ingredientes: ['Cuádruple cheddar Milkau', 'Medallón 120gr', 'Barbacoa', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/cheese/cheese.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 10500, Doble: 12500, Triple: 14500 },
   },
   {
@@ -31,7 +30,7 @@ export const MENU = [
     nombre: 'Burger Cheese Onion',
     ingredientes: ['Doble cheddar Milkau', 'Medallón 120gr', 'Panceta ahumada', '3 aros de cebolla rebozados', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/cheese-onion/cheese-onion.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 13150, Doble: 15150, Triple: 17150 },
   },
   {
@@ -40,7 +39,7 @@ export const MENU = [
     nombre: 'Burger Especial',
     ingredientes: ['Triple queso Dambo La Paulina', 'Medallón 120gr', 'Jamón cocido Lario', 'Lechuga fresca', 'Tomate', 'Huevo', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/especial/especial.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 13000, Doble: 15000, Triple: 17000 },
   },
   {
@@ -49,7 +48,7 @@ export const MENU = [
     nombre: 'Burger De Lujo',
     ingredientes: ['Triple cheddar Milkau', 'Medallón 120gr', 'Panceta ahumada', 'Cebolla morada', 'Lechuga fresca', 'Tomate', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/de-lujo/de-lujo.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 14000, Doble: 16000, Triple: 18000 },
   },
   {
@@ -58,7 +57,7 @@ export const MENU = [
     nombre: 'Burger Oklahoma',
     ingredientes: ['Triple cheddar Milkau', 'Medallón smasheado con cebolla', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/oklahoma/oklahoma.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 12000, Doble: 14000, Triple: 16000 },
   },
   {
@@ -67,7 +66,7 @@ export const MENU = [
     nombre: 'Burger Roque',
     ingredientes: ['Medallón 120gr (uno smasheado c/ cebolla y roquefort, otro con Dambo)', 'Panceta ahumada', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/roque/roque.png',
+    imagen: '/sin-imagen.png',
     precios: { Doble: 17000, Triple: 19000 },
   },
   {
@@ -85,7 +84,7 @@ export const MENU = [
     nombre: 'Burger Cheta',
     ingredientes: ['Doble queso cheddar Milkau', 'Medallón 120gr', 'Lechuga fresca', 'Tomate', 'Huevo', 'Mayo Nahitan'],
     incluye: 'Con pote y dip de mayo.',
-    imagen: '/cheta/cheta.jpeg',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 15000, Doble: 17000 },
   },
   {
@@ -94,7 +93,7 @@ export const MENU = [
     nombre: 'Burger Muzza',
     ingredientes: ['Doble queso cheddar Milkau', 'Medallón 120gr', 'Panceta ahumada', 'Bastones de muzzarella', 'Barbacoa', 'Mayo Nahitan'],
     incluye: 'Con pote y dip de mayo.',
-    imagen: '/muzza/muzza.jpeg',
+    imagen: '/sin-imagen.png',
     precios: { Doble: 15000, Triple: 17000 },
   },
   {
@@ -103,7 +102,7 @@ export const MENU = [
     nombre: 'Zapping Especial',
     ingredientes: ['Medallón de carne', 'Lechuga fresca', 'Tomate', 'Jamón cocido Lario', 'Queso cremoso', 'Huevo', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/zapping-especial/zapping-especial.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 15000, Doble: 19000 },
   },
   {
@@ -112,26 +111,8 @@ export const MENU = [
     nombre: 'Zapping Cheddar',
     ingredientes: ['Medallón de carne', 'Cheddar Milkau', 'Panceta ahumada', 'Cebolla caramelizada', 'Barbacoa', 'Mayo Nahitan'],
     incluye: 'Con papas y dip de mayo.',
-    imagen: '/zapping-cheddar/zapping-cheddar.png',
+    imagen: '/sin-imagen.png',
     precios: { Simple: 18500, Doble: 22000 },
-  },
-  {
-    id: 'combo-duo',
-    categoria: 'combos',
-    nombre: 'Combo Dúo',
-    ingredientes: ['1 Cheese simple partida por la mitad', '2 Nuggets de pollo', '2 bastones de mozzarella', 'Papas con cheddar, panceta y verdeo', 'Dip de barbacoa y dip de mayonesa'],
-    incluye: 'Ideal para compartir entre 2.',
-    imagen: '/combo-duo/combo-duo.jpeg',
-    precios: { Único: 15000 },
-  },
-  {
-    id: 'combo-amigos',
-    categoria: 'combos',
-    nombre: 'Combo Amigos',
-    ingredientes: ['3 Cheese burger', '3 bastones de mozzarella', '3 patitas de pollo', 'Papas con cheddar, panceta y verdeo'],
-    incluye: 'Ideal para compartir entre amigos.',
-    imagen: '/combo-amigos/combo-amigos.jpeg',
-    precios: { Único: 35000 },
   },
   {
     id: 'pepsi',
