@@ -1,6 +1,5 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
-import ProcessSection from '@/components/ProcessSection';
 import MenuSection from '@/components/MenuSection';
 import PromoBanner from '@/components/PromoBanner';
 import CartDrawer from '@/components/CartDrawer';
@@ -13,7 +12,6 @@ export default function Home() {
     <main>
       <Header />
       <Hero />
-      <ProcessSection />
       <MenuSection />
       <PromoBanner />
       <Footer />

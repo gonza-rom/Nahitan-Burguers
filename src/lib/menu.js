@@ -2,6 +2,7 @@
 export const CATEGORIAS = [
   { id: 'burgers', nombre: "Burger's" },
   { id: 'zapping', nombre: 'Zapping' },
+  { id: 'milas-lomos', nombre: 'Milas y Lomos' },
   { id: 'bebidas', nombre: 'Bebidas' },
 ];
 
@@ -113,6 +114,33 @@ export const MENU = [
     incluye: 'Con papas y dip de mayo.',
     imagen: '/sin-imagen.png',
     precios: { Simple: 18500, Doble: 22000 },
+  },
+  {
+    id: 'mila-comun',
+    categoria: 'milas-lomos',
+    nombre: 'Mila Común',
+    ingredientes: ['Mila de nalga', 'Mayo', 'Mostaza', 'Lechuga fresca', 'Tomate'],
+    incluye: 'Con papas fritas y dip de mayo.',
+    imagen: '/mila-comun/mila-comun.jpeg',
+    precios: { Único: 15000 },
+  },
+  {
+    id: 'mila-especial',
+    categoria: 'milas-lomos',
+    nombre: 'Mila Especial',
+    ingredientes: ['Mila de nalga', 'Huevo', 'Queso Dambo La Paulina', 'Jamón cocido Lario', 'Lechuga fresca', 'Tomate', 'Mayo', 'Mostaza'],
+    incluye: 'Con papas fritas y dip de mayo.',
+    imagen: '/mila-especial/mila-especial.jpeg',
+    precios: { Único: 18000 },
+  },
+  {
+    id: 'lomo-especial',
+    categoria: 'milas-lomos',
+    nombre: 'Lomo Especial',
+    ingredientes: ['Bife de lomo', 'Lechuga fresca', 'Tomate', 'Huevo', 'Queso Dambo La Paulina', 'Jamón cocido Lario', 'Mayo', 'Mostaza'],
+    incluye: 'Con papas fritas y dip de mayo.',
+    imagen: '/lomo-especial/lomo-especial.jpeg',
+    precios: { Único: 18000 },
   },
   {
     id: 'pepsi',
