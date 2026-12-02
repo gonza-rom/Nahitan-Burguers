@@ -6,13 +6,18 @@ import CartDrawer from '@/components/CartDrawer';
 import CartToast from '@/components/CartToast';
 import WhatsappFloat from '@/components/WhatsappFloat';
 import Footer from '@/components/Footer';
+import { getMenu } from '@/lib/menu';
 
-export default function Home() {
+export const dynamic = 'force-dynamic';
+
+export default async function Home() {
+  const { categorias, menu } = await getMenu();
+
   return (
     <main>
       <Header />
       <Hero />
-      <MenuSection />
+      <MenuSection categorias={categorias} menu={menu} />
       <PromoBanner />
       <Footer />
       <CartDrawer />

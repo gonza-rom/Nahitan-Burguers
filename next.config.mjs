@@ -30,6 +30,11 @@ const nextConfig = {
         hostname: 'lh3.googleusercontent.com',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'upnbxhirzvdvewxdztsh.supabase.co',
+        pathname: '/storage/v1/object/public/**',
+      },
     ],
   },
 };

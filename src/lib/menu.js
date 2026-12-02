@@ -1,4 +1,6 @@
 // lib/menu.js
+import { createClient } from '@supabase/supabase-js';
+
 export const CATEGORIAS = [
   { id: 'burgers', nombre: "Burger's" },
   { id: 'zapping', nombre: 'Zapping' },
@@ -184,4 +186,46 @@ export function fmtPrecio(n) {
   return new Intl.NumberFormat('es-AR', {
     style: 'currency', currency: 'ARS', maximumFractionDigits: 0,
   }).format(n);
+}
+
+// Lee el menú en vivo desde la misma base de datos que usa el sistema de caja
+// (Nahitan-POS), para que un cambio de precio o producto ahí se refleje acá
+// sin tocar código. Si la base no responde, se usa el menú fijo de arriba.
+export async function getMenu() {
+  try {
+    const supabase = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL,
+      process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,
+      { auth: { persistSession: false } }
+    );
+
+    const [{ data: categoriasDb, error: errCategorias }, { data: productosDb, error: errProductos }] =
+      await Promise.all([
+        supabase.from('categorias').select('id, nombre').order('orden'),
+        supabase
+          .from('productos')
+          .select('id, categoria_id, nombre, descripcion, ingredientes, imagen, variantes')
+          .eq('activo', true)
+          .order('orden'),
+      ]);
+
+    if (errCategorias || errProductos || !categoriasDb?.length || !productosDb?.length) {
+      throw errCategorias || errProductos || new Error('El menú de la base de datos está vacío');
+    }
+
+    const menu = productosDb.map((p) => ({
+      id: p.id,
+      categoria: p.categoria_id,
+      nombre: p.nombre,
+      ingredientes: p.ingredientes || [],
+      incluye: p.descripcion || '',
+      imagen: p.imagen || '/sin-imagen.png',
+      precios: Object.fromEntries(p.variantes.map((v) => [v.nombre, v.precio])),
+    }));
+
+    return { categorias: categoriasDb, menu };
+  } catch (e) {
+    console.error('No se pudo leer el menú desde Supabase, se usa el menú de respaldo:', e?.message || e);
+    return { categorias: CATEGORIAS, menu: MENU };
+  }
 }

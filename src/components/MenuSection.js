@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import { MENU, CATEGORIAS, fmtPrecio } from '@/lib/menu';
+import { fmtPrecio } from '@/lib/menu';
 import { useCart } from '@/context/CartContext';
 import ProductModal from '@/components/ProductModal';
 
@@ -95,7 +95,7 @@ function precioDesde(burger) {
   return Math.min(...Object.values(burger.precios));
 }
 
-export default function MenuSection() {
+export default function MenuSection({ categorias, menu }) {
   const [categoriaActiva, setCategoriaActiva] = useState('todas');
   const [precioActivo, setPrecioActivo] = useState('todos');
   const [orden, setOrden] = useState('relevancia');
@@ -115,7 +115,7 @@ export default function MenuSection() {
 
   const rango = RANGOS_PRECIO.find((r) => r.id === precioActivo);
 
-  const productosFiltrados = MENU.filter((b) => {
+  const productosFiltrados = menu.filter((b) => {
     const coincideCategoria = categoriaActiva === 'todas' || b.categoria === categoriaActiva;
     const desde = precioDesde(b);
     const coincidePrecio =
@@ -196,7 +196,7 @@ export default function MenuSection() {
               >
                 Todas
               </button>
-              {CATEGORIAS.map((cat) => (
+              {categorias.map((cat) => (
                 <button
                   key={cat.id}
                   onClick={() => setCategoriaActiva(cat.id)}
