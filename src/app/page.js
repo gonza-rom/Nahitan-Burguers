@@ -8,7 +8,7 @@ import WhatsappFloat from '@/components/WhatsappFloat';
 import Footer from '@/components/Footer';
 import { getMenu } from '@/lib/menu';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 60;
 
 export default async function Home() {
   const { categorias, menu } = await getMenu();
